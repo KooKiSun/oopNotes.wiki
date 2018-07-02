@@ -4,14 +4,14 @@
 
 ***
 
-##Class 영역
+### Class 영역
 * abstracr class 지정시 상속받는 자녀 class가 하나라도 존재해야지 include 한 페이지에서 동작함.
 * 메인 페이지의 골격은 수정되면 안되기 때문에 final funtion 으로 지정함.
 * php 내부에 return 지시어는 php 7버전 부터 동작.. return 대신 echo로 사용 가능함.
 * MainPage class를 만들고, 자녀 class인 page class에서 페이지를 구성할 수 있도록 abstract function 을 생성.
 
 ***
-##MainPage 영역
+### MainPage 영역
 *.inc 파일을 include하고, MainPage 객체를 생성, 필요한 변수들의 값을 대입한 후 페이지 출력.
 
 ***
