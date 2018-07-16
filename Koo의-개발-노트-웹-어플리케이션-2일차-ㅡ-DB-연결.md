@@ -6,7 +6,8 @@ DB접속 정보의 경우 웹 어플리케이션에서 매우 중요한 부분�
 
 ***
 
-### Sql-Injection 공격 -> 2가지 방법 중 1차적으로 mysqli_real_escape_string을 적용했다가
+### Sql-Injection 공격 
+2가지 방법 중 1차적으로 mysqli_real_escape_string을 적용했다가
 mysqli_prepare 로 변경.
 
 여긴 이미지.
