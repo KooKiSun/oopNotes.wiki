@@ -5,10 +5,4 @@
 
 ***
 
-### View 단
-subView.php, subList.php, subEdit.php
-
-### process 단
-p_subView.php, p_subList.php, p_subEdit.php
-
-#### subEdit.php -> CheckEdit 적용 방법까지 진행해보자..
+mainSubList.php, postList.php 파일을 추가하여 작업함.
